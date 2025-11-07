@@ -1,0 +1,58 @@
+[
+  {
+    "code": "E001",
+    "name": "Espeto de Carne",
+    "category": "Espetos",
+    "price": 12.0,
+    "display_order": 1
+  },
+  {
+    "code": "E002",
+    "name": "Espeto de Frango",
+    "category": "Espetos",
+    "price": 11.0,
+    "display_order": 2
+  },
+  {
+    "code": "E003",
+    "name": "Queijo Coalho",
+    "category": "Espetos",
+    "price": 10.0,
+    "display_order": 3
+  },
+  {
+    "code": "A010",
+    "name": "Farofa",
+    "category": "Acompanhamentos",
+    "price": 6.0,
+    "display_order": 1
+  },
+  {
+    "code": "A011",
+    "name": "Vinagrete",
+    "category": "Acompanhamentos",
+    "price": 6.0,
+    "display_order": 2
+  },
+  {
+    "code": "B010",
+    "name": "Refrigerante 350ml",
+    "category": "Bebidas",
+    "price": 6.0,
+    "display_order": 1
+  },
+  {
+    "code": "B011",
+    "name": "Água Mineral",
+    "category": "Bebidas",
+    "price": 4.0,
+    "display_order": 2
+  },
+  {
+    "code": "S001",
+    "name": "Pudim",
+    "category": "Sobremesas",
+    "price": 8.0,
+    "display_order": 1
+  }
+]

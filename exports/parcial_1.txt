@@ -1,0 +1,13 @@
+Parcial Pedido #1 - 2025-10-06 20:45:51.654866
+
+1x Farofa - 6.00 -> 6.00
+1x Farofa - 6.00 -> 6.00
+1x Espeto de Carne - 12.00 -> 12.00
+1x Pudim - 8.00 -> 8.00
+1x Espeto de Frango - 11.00 -> 11.00
+
+Subtotal: 43.00
+Serviço 10%: 0.00
+Total: 43.00
+Pago: 0.00
+Saldo: 43.00

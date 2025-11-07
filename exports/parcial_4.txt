@@ -1,0 +1,13 @@
+Parcial Pedido #4 - 2025-10-12 09:06:33.004700
+
+10x Espeto de Carne - 12.00 -> 120.00
+50x Queijo Coalho - 10.00 -> 500.00
+30x Refrigerante 350ml - 6.00 -> 180.00
+1x Vinagrete - 6.00 -> 6.00
+5x Farofa - 6.00 -> 30.00
+
+Subtotal: 836.00
+Serviço 10%: 83.60
+Total: 919.60
+Pago: 120.00
+Saldo: 799.60

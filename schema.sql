@@ -1,0 +1,62 @@
+
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  login TEXT UNIQUE NOT NULL,
+  pass_hash TEXT NOT NULL,
+  role TEXT NOT NULL CHECK (role IN ('GERENTE','GARCOM')),
+  active INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS tables (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  number TEXT NOT NULL UNIQUE,
+  status TEXT NOT NULL DEFAULT 'LIVRE',
+  updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS menu_items (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  code TEXT UNIQUE NOT NULL,
+  name TEXT NOT NULL,
+  category TEXT NOT NULL,
+  price REAL NOT NULL,
+  active INTEGER NOT NULL DEFAULT 1,
+  display_order INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS orders (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  table_id INTEGER NOT NULL,
+  opened_by INTEGER NOT NULL,
+  opened_at TEXT NOT NULL,
+  notes TEXT,
+  service10 INTEGER NOT NULL DEFAULT 0,
+  status TEXT NOT NULL DEFAULT 'ABERTO',
+  FOREIGN KEY (table_id) REFERENCES tables(id),
+  FOREIGN KEY (opened_by) REFERENCES users(id)
+);
+CREATE TABLE IF NOT EXISTS order_items (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  order_id INTEGER NOT NULL,
+  item_id INTEGER NOT NULL,
+  qty INTEGER NOT NULL,
+  unit_price REAL NOT NULL,
+  subtotal REAL NOT NULL,
+  waiter_id INTEGER NOT NULL,
+  item_note TEXT,
+  canceled INTEGER NOT NULL DEFAULT 0,
+  canceled_by INTEGER,
+  cancel_reason TEXT,
+  canceled_at TEXT,
+  FOREIGN KEY (order_id) REFERENCES orders(id),
+  FOREIGN KEY (item_id) REFERENCES menu_items(id),
+  FOREIGN KEY (waiter_id) REFERENCES users(id)
+);
+CREATE TABLE IF NOT EXISTS payments (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  order_id INTEGER NOT NULL,
+  method TEXT NOT NULL,
+  amount REAL NOT NULL,
+  change REAL NOT NULL DEFAULT 0,
+  paid_at TEXT NOT NULL,
+  FOREIGN KEY (order_id) REFERENCES orders(id)
+);

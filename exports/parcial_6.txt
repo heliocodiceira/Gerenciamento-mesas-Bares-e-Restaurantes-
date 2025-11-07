@@ -1,0 +1,10 @@
+Parcial Pedido #6 - 2025-10-07 14:18:40.720258
+
+1x Vinagrete - 6.00 -> 6.00
+15x Espetinho de Carne de Sol c/ Queijo - 14.00 -> 210.00
+
+Subtotal: 216.00
+Serviço 10%: 0.00
+Total: 216.00
+Pago: 0.00
+Saldo: 216.00

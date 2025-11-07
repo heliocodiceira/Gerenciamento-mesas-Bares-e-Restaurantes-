@@ -1,0 +1,11 @@
+Parcial Pedido #3 - 2025-10-06 20:52:02.245737
+
+1x Água Mineral - 4.00 -> 4.00
+1x Queijo Coalho - 10.00 -> 10.00
+50x Refrigerante 350ml - 6.00 -> 300.00
+
+Subtotal: 314.00
+Serviço 10%: 0.00
+Total: 314.00
+Pago: 50.00
+Saldo: 264.00

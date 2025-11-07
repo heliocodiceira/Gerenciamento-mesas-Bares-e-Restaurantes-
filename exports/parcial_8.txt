@@ -1,0 +1,11 @@
+Parcial Pedido #8 - 2025-11-06 09:25:51.691842
+
+2x Espeto de Carne - 12.00 -> 24.00
+1x Espetinho Coração - 12.00 -> 12.00
+5x Refrigerante 350ml - 6.00 -> 30.00
+
+Subtotal: 66.00
+Serviço 10%: 0.00
+Total: 66.00
+Pago: 15.00
+Saldo: 51.00
